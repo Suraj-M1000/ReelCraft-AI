@@ -1,0 +1,103 @@
+
+{% extends "base.html" %}
+
+{% block title %}ReelCraft AI - Create Reels with AI Narration{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet"
+      href="{{ url_for('static', filename='css/home.css') }}">
+{% endblock %}
+
+{% block content %}
+
+<section class="hero-section">
+    <div class="container">
+        <h1 class="hero-title">
+            Turn Your Images into Engaging Reels
+        </h1>
+
+        <p class="hero-subtitle">
+            Upload your images, add your story, and let AI generate
+            narration for a vertical slideshow reel.
+        </p>
+
+        <a href="{{ url_for('create') }}" class="cta-button">
+            Start Creating
+        </a>
+    </div>
+</section>
+
+<section class="features-section">
+    <div class="container">
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="feature-card">
+                    <i class="fas fa-images feature-icon">⧉</i>
+                    <h3>Image Slideshow</h3>
+                    <p>
+                        Upload multiple images and combine them
+                        into a vertical slideshow.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="feature-card">
+                    <i class="fas fa-microphone feature-icon">◎</i>
+                    <h3>AI Voice Narration</h3>
+                    <p>
+                        Convert your written story into natural
+                        speech using ElevenLabs.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="feature-card">
+                    <i class="fas fa-film feature-icon">▶</i>
+                    <h3>Reel Generation</h3>
+                    <p>
+                        Combine your slideshow and narration
+                        into a vertical MP4 reel.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="showcase-section">
+    <div class="container">
+        <h2 class="showcase-title">Featured Creations</h2>
+
+        <div class="image-grid">
+            <img src="{{ url_for('static', filename='images/1.jpg') }}"
+                 alt="Example reel image 1"
+                 class="showcase-image">
+
+            <img src="{{ url_for('static', filename='images/2.png') }}"
+                 alt="Example reel image 2"
+                 class="showcase-image">
+
+            <img src="{{ url_for('static', filename='images/3.png') }}"
+                 alt="Example reel image 3"
+                 class="showcase-image">
+
+            <img src="{{ url_for('static', filename='images/4.jpg') }}"
+                 alt="Example reel image 4"
+                 class="showcase-image">
+
+            <img src="{{ url_for('static', filename='images/5.jpg') }}"
+                 alt="Example reel image 5"
+                 class="showcase-image">
+
+            <img src="{{ url_for('static', filename='images/6.png') }}"
+                 alt="Example reel image 6"
+                 class="showcase-image">
+        </div>
+    </div>
+</section>
+
+{% endblock %}

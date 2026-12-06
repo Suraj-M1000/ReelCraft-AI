@@ -1,0 +1,64 @@
+
+{% extends "base.html" %}
+
+{% block title %}Gallery - ReelCraft AI{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet"
+      href="{{ url_for('static', filename='css/gallery.css') }}">
+{% endblock %}
+
+{% block content %}
+
+<section class="gallery-container">
+    <div class="container">
+
+        <h1 class="gallery-title">Your Reel Gallery</h1>
+
+        {% if reels %}
+
+            <div class="gallery-grid">
+
+                {% for reel in reels %}
+
+                    <div class="gallery-item">
+                        <video controls
+                               preload="metadata"
+                               playsinline>
+
+                            <source
+                                src="{{ url_for('static', filename='reels/' ~ reel) }}"
+                                type="video/mp4"
+                            >
+
+                            Your browser does not support video playback.
+
+                        </video>
+                    </div>
+
+                {% endfor %}
+
+            </div>
+
+        {% else %}
+
+            <div class="empty-gallery">
+                <h2>No Reels Yet</h2>
+
+                <p>
+                    You haven't generated any reels.
+                    Start by uploading your images and narration.
+                </p>
+
+                <a href="{{ url_for('create') }}"
+                   class="cta-button">
+                    Create Your First Reel
+                </a>
+            </div>
+
+        {% endif %}
+
+    </div>
+</section>
+
+{% endblock %}

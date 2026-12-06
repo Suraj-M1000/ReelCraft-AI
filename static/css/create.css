@@ -1,0 +1,258 @@
+
+/* ========================================
+   REELCRAFT AI - CREATE PAGE
+======================================== */
+
+/* ---------- Main Section ---------- */
+
+.upload-section {
+    padding: 75px 0 90px;
+}
+
+.upload-container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 42px;
+
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+}
+
+/* ---------- Heading ---------- */
+
+.upload-title {
+    font-size: clamp(2rem, 4vw, 2.7rem);
+    font-weight: 750;
+    letter-spacing: -1px;
+    margin-bottom: 12px;
+}
+
+.upload-instructions {
+    color: var(--text-secondary);
+    font-size: 0.98rem;
+    margin-bottom: 35px;
+    line-height: 1.7;
+}
+
+/* ---------- Upload Form ---------- */
+
+.dropzone {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.fallback {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+#fileInputs {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.file-input-group {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px;
+
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+}
+
+.file-input-group label {
+    display: none;
+}
+
+.file-input {
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+.file-input::file-selector-button {
+    padding: 9px 14px;
+    margin-right: 14px;
+
+    background: var(--accent-soft);
+    color: var(--accent-primary);
+
+    border: 1px solid rgba(139, 92, 246, 0.25);
+    border-radius: var(--radius-sm);
+
+    font-weight: 600;
+    cursor: pointer;
+    transition: background var(--transition);
+}
+
+.file-input::file-selector-button:hover {
+    background: rgba(139, 92, 246, 0.22);
+}
+
+/* ---------- Add / Remove Buttons ---------- */
+
+.add-file-btn {
+    align-self: flex-start;
+    padding: 10px 16px;
+
+    background: transparent;
+    color: var(--accent-primary);
+
+    border: 1px dashed var(--accent-primary);
+    border-radius: var(--radius-sm);
+
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: background var(--transition);
+}
+
+.add-file-btn:hover {
+    background: var(--accent-soft);
+}
+
+.remove-file-btn {
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(239, 68, 68, 0.10);
+    color: var(--error);
+
+    border: 1px solid rgba(239, 68, 68, 0.2);
+    border-radius: var(--radius-sm);
+
+    font-size: 1.2rem;
+    transition: background var(--transition);
+}
+
+.remove-file-btn:hover:not(:disabled) {
+    background: rgba(239, 68, 68, 0.22);
+}
+
+.remove-file-btn:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+/* ---------- Narration Input ---------- */
+
+.text-input-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.text-input-container label {
+    color: var(--text-primary);
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.text-input {
+    width: 100%;
+    min-height: 170px;
+    padding: 16px;
+
+    resize: vertical;
+
+    background: var(--bg-card);
+    color: var(--text-primary);
+
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+
+    font-size: 0.95rem;
+    line-height: 1.7;
+
+    outline: none;
+    transition: border-color var(--transition),
+                box-shadow var(--transition);
+}
+
+.text-input::placeholder {
+    color: var(--text-muted);
+}
+
+.text-input:focus {
+    border-color: var(--accent-primary);
+    box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+/* ---------- Submit Button ---------- */
+
+.submit-btn {
+    width: 100%;
+    min-height: 52px;
+    margin-top: 5px;
+
+    border-radius: var(--radius-md);
+    font-size: 1rem;
+}
+
+.submit-btn:focus-visible,
+.add-file-btn:focus-visible,
+.remove-file-btn:focus-visible {
+    outline: 2px solid var(--accent-primary);
+    outline-offset: 3px;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 600px) {
+
+    .upload-section {
+        padding: 45px 0 65px;
+    }
+
+    .upload-container {
+        padding: 25px 18px;
+    }
+
+    .upload-instructions {
+        font-size: 0.9rem;
+    }
+
+    .file-input-group {
+        padding: 10px;
+        gap: 8px;
+    }
+
+    .file-input {
+        font-size: 0.78rem;
+    }
+
+    .file-input::file-selector-button {
+        padding: 8px;
+        margin-right: 7px;
+    }
+}
+
+/* ---------- Form Feedback ---------- */
+
+.form-status {
+    color: var(--error);
+    font-size: 0.9rem;
+    margin: -10px 0 0;
+}
+
+.form-status:empty {
+    display: none;
+}
+
+.submit-btn:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+    transform: none;
+}

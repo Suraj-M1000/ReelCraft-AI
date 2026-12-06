@@ -1,0 +1,96 @@
+
+{% extends "base.html" %}
+
+{% block title %}Create Reel - ReelCraft AI{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet"
+      href="{{ url_for('static', filename='css/create.css') }}">
+{% endblock %}
+
+{% block content %}
+
+<section class="upload-section">
+    <div class="container">
+        <div class="upload-container">
+
+            <h1 class="upload-title">Create Your Reel</h1>
+
+            <p class="upload-instructions">
+                Upload multiple images and enter your narration.
+                We'll turn them into a vertical slideshow reel.
+            </p>
+
+            <form action="{{ url_for('create') }}"
+                  method="POST"
+                  enctype="multipart/form-data"
+                  class="dropzone"
+                  id="myDropzone">
+
+                <input type="hidden" name="myid" value="{{ myid }}">
+
+                <div class="fallback">
+                    <div id="fileInputs">
+
+                        <div class="file-input-group">
+                            <label for="file1">Upload Images</label>
+
+                            <input
+                                id="file1"
+                                name="file1"
+                                type="file"
+                                class="file-input"
+                                accept=".png,.jpg,.jpeg"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="remove-file-btn"
+                                disabled
+                                aria-label="Remove image input"
+                            >
+                                ×
+                            </button>
+                        </div>
+
+                    </div>
+
+                    <button type="button" class="add-file-btn" id="addFileBtn">
+                        + Add Another Image
+                    </button>
+                </div>
+
+                <div class="text-input-container">
+                    <label for="textInput">
+                        Enter Your Narration
+                    </label>
+
+                    <textarea
+                        class="text-input"
+                        id="textInput"
+                        name="text"
+                        placeholder="Write the story you want to convert into voice narration..."
+                        rows="5"
+                        required
+                    ></textarea>
+                </div>
+
+                <button type="submit"
+                        class="submit-btn"
+                        id="submitBtn">
+                    Generate Reel
+                </button>
+
+            </form>
+
+        </div>
+    </div>
+</section>
+
+{% endblock %}
+
+
+{% block extra_js %}
+<script src="{{ url_for('static', filename='js/create.js') }}" defer></script>
+{% endblock %}

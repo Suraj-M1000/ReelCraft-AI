@@ -1,0 +1,126 @@
+
+/* ========================================
+   REELCRAFT AI - GALLERY PAGE
+======================================== */
+
+/* ---------- Gallery Layout ---------- */
+
+.gallery-container {
+    padding: 65px 0 90px;
+}
+
+.gallery-title {
+    margin-bottom: 35px;
+
+    font-size: clamp(2rem, 4vw, 2.7rem);
+    font-weight: 750;
+    letter-spacing: -1px;
+}
+
+/* ---------- Video Grid ---------- */
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 26px;
+}
+
+.gallery-item {
+    min-width: 0;
+    overflow: hidden;
+
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+
+    transition: transform var(--transition),
+                border-color var(--transition);
+}
+
+.gallery-item:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent-primary);
+}
+
+/* ---------- Video Player ---------- */
+
+.gallery-item video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 9 / 16;
+
+    object-fit: contain;
+    background: #08080b;
+}
+
+/* ---------- Empty Gallery ---------- */
+
+.empty-gallery {
+    min-height: 350px;
+    padding: 50px 25px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    background: var(--bg-secondary);
+    border: 1px dashed var(--border-color);
+    border-radius: var(--radius-lg);
+}
+
+.empty-gallery h2 {
+    margin-bottom: 12px;
+    font-size: 1.7rem;
+    font-weight: 700;
+}
+
+.empty-gallery p {
+    max-width: 440px;
+    margin-bottom: 25px;
+
+    color: var(--text-secondary);
+    line-height: 1.7;
+}
+
+.empty-gallery .cta-button {
+    border-radius: var(--radius-md);
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 900px) {
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+}
+
+@media (max-width: 520px) {
+
+    .gallery-container {
+        padding: 45px 0 65px;
+    }
+
+    .gallery-title {
+        margin-bottom: 25px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .gallery-item {
+        max-width: 380px;
+        width: 100%;
+        margin-inline: auto;
+    }
+
+    .empty-gallery {
+        min-height: 300px;
+        padding: 35px 18px;
+    }
+}

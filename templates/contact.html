@@ -1,0 +1,54 @@
+
+{% extends "base.html" %}
+
+{% block title %}Contact Us - ReelCraft AI{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet"
+      href="{{ url_for('static', filename='css/info.css') }}">
+{% endblock %}
+
+{% block content %}
+
+<section class="info-hero contact-hero">
+    <div class="container">
+        <span class="info-label">GET IN TOUCH</span>
+
+        <h1>Let's Connect</h1>
+
+        <p>
+            Have questions, feedback, or suggestions about
+            ReelCraft AI? We'd be happy to hear from you.
+        </p>
+    </div>
+</section>
+
+<section class="info-section">
+    <div class="container">
+
+        <div class="contact-card">
+            <div class="contact-icon">
+                <span>✉</span>
+            </div>
+
+            <h2>Contact the Creator</h2>
+
+            <p>
+                For project-related questions, suggestions,
+                or collaboration opportunities, you can
+                reach out through the creator's GitHub profile.
+            </p>
+
+            <!-- Replace the placeholder with your actual GitHub profile URL -->
+            <a href="https://github.com/Suraj-M1000"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="contact-link">
+                Visit GitHub Profile
+            </a>
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}

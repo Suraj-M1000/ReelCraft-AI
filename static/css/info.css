@@ -1,0 +1,199 @@
+
+/* ========================================
+   REELCRAFT AI - ABOUT & CONTACT
+======================================== */
+
+.info-hero {
+    padding: 90px 0 70px;
+    text-align: center;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 0%,
+            rgba(139, 92, 246, 0.16),
+            transparent 65%
+        );
+}
+
+.info-hero .container {
+    max-width: 850px;
+}
+
+.info-label {
+    display: inline-block;
+    margin-bottom: 20px;
+
+    color: var(--accent-primary);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.info-hero h1 {
+    margin-bottom: 20px;
+
+    font-size: clamp(2.3rem, 5vw, 3.6rem);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -1.5px;
+}
+
+.info-hero p {
+    max-width: 650px;
+    margin: 0 auto;
+
+    color: var(--text-secondary);
+    font-size: 1.05rem;
+    line-height: 1.8;
+}
+
+.info-section {
+    padding: 30px 0 80px;
+}
+
+.info-section .container {
+    max-width: 900px;
+}
+
+.info-card {
+    padding: 32px;
+    margin-bottom: 24px;
+
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+}
+
+.info-card h2 {
+    margin-bottom: 18px;
+    font-size: 1.45rem;
+    font-weight: 700;
+}
+
+.info-card p {
+    margin-bottom: 14px;
+    color: var(--text-secondary);
+    line-height: 1.8;
+}
+
+.info-steps {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.info-steps span {
+    color: var(--accent-primary);
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+.info-steps h3 {
+    margin: 10px 0;
+    font-size: 1rem;
+}
+
+.info-steps p {
+    font-size: 0.9rem;
+}
+
+.tech-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.tech-list span {
+    padding: 9px 15px;
+
+    color: var(--accent-primary);
+    background: var(--accent-soft);
+
+    border: 1px solid rgba(139, 92, 246, 0.2);
+    border-radius: var(--radius-sm);
+
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+/* ---------- Contact ---------- */
+
+.contact-card {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 45px 35px;
+
+    text-align: center;
+
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+}
+
+.contact-icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 22px;
+
+    display: grid;
+    place-items: center;
+
+    color: var(--accent-primary);
+    background: var(--accent-soft);
+
+    border-radius: var(--radius-md);
+    font-size: 1.8rem;
+}
+
+.contact-card h2 {
+    margin-bottom: 14px;
+}
+
+.contact-card p {
+    margin-bottom: 25px;
+    color: var(--text-secondary);
+    line-height: 1.8;
+}
+
+.contact-link {
+    display: inline-block;
+    padding: 12px 22px;
+
+    color: white;
+    background: var(--accent-primary);
+
+    border-radius: var(--radius-sm);
+    font-weight: 600;
+
+    transition: background var(--transition);
+}
+
+.contact-link:hover {
+    background: var(--accent-hover);
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 650px) {
+
+    .info-hero {
+        padding: 65px 0 45px;
+    }
+
+    .info-section {
+        padding: 20px 0 55px;
+    }
+
+    .info-card {
+        padding: 24px 20px;
+    }
+
+    .info-steps {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .contact-card {
+        padding: 35px 20px;
+    }
+}

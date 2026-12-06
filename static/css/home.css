@@ -1,0 +1,213 @@
+
+/* ========================================
+   REELCRAFT AI - HOMEPAGE
+======================================== */
+
+/* ---------- Hero Section ---------- */
+
+.hero-section {
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    padding: 100px 0;
+
+    background:
+        radial-gradient(
+            ellipse at 75% 20%,
+            rgba(139, 92, 246, 0.16),
+            transparent 55%
+        ),
+        var(--bg-primary);
+}
+
+.hero-section .container {
+    max-width: 1120px;
+}
+
+.hero-title {
+    max-width: 800px;
+    font-size: clamp(2.4rem, 5vw, 4rem);
+    font-weight: 800;
+    line-height: 1.12;
+    letter-spacing: -2px;
+    margin-bottom: 24px;
+}
+
+.hero-subtitle {
+    max-width: 650px;
+    color: var(--text-secondary);
+    font-size: 1.15rem;
+    line-height: 1.8;
+    margin-bottom: 32px;
+}
+
+.hero-section .cta-button {
+    padding: 15px 30px;
+    font-size: 1rem;
+    border-radius: var(--radius-md);
+}
+
+/* ---------- Features Section ---------- */
+
+.features-section {
+    padding: 70px 0;
+}
+
+.features-section .row {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.features-section .col-md-4 {
+    min-width: 0;
+}
+
+.feature-card {
+    height: 100%;
+    padding: 32px 26px;
+
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+
+    transition:
+        transform var(--transition),
+        border-color var(--transition),
+        background var(--transition);
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    background: var(--bg-card-hover);
+    border-color: var(--accent-primary);
+}
+
+.feature-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 52px;
+    height: 52px;
+    margin-bottom: 22px;
+
+    background: var(--accent-soft);
+    color: var(--accent-primary);
+
+    border-radius: var(--radius-md);
+    font-size: 1.4rem;
+}
+
+.feature-card h3 {
+    font-size: 1.2rem;
+    font-weight: 650;
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* ---------- Featured Creations ---------- */
+
+.showcase-section {
+    padding: 70px 0 90px;
+}
+
+.showcase-title {
+    font-size: 2rem;
+    font-weight: 750;
+    letter-spacing: -0.7px;
+    margin-bottom: 32px;
+}
+
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.showcase-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+
+    transition:
+        transform var(--transition),
+        border-color var(--transition);
+}
+
+.showcase-image:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent-primary);
+}
+
+/* ---------- Responsive Layout ---------- */
+
+@media (max-width: 768px) {
+
+    .hero-section {
+        min-height: auto;
+        padding: 80px 0;
+    }
+
+    .hero-title {
+        letter-spacing: -1px;
+    }
+
+    .features-section .row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .image-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+
+    .showcase-title {
+        font-size: 1.7rem;
+    }
+}
+
+@media (max-width: 520px) {
+
+    .hero-section {
+        padding: 65px 0;
+    }
+
+    .hero-title {
+        font-size: 2.3rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+
+    .features-section {
+        padding: 45px 0;
+    }
+
+    .features-section .row {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-card {
+        padding: 26px 22px;
+    }
+
+    .showcase-section {
+        padding: 45px 0 65px;
+    }
+
+    .image-grid {
+        gap: 12px;
+    }
+}

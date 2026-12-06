@@ -1,0 +1,86 @@
+
+{% extends "base.html" %}
+
+{% block title %}About Us - ReelCraft AI{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet"
+      href="{{ url_for('static', filename='css/info.css') }}">
+{% endblock %}
+
+{% block content %}
+
+<section class="info-hero">
+    <div class="container">
+        <span class="info-label">ABOUT REELCRAFT AI</span>
+
+        <h1>Turning Stories into Visual Experiences</h1>
+
+        <p>
+            ReelCraft AI makes it easier to transform your images
+            and written stories into engaging vertical video reels.
+        </p>
+    </div>
+</section>
+
+<section class="info-section">
+    <div class="container">
+
+        <div class="info-card">
+            <h2>Our Project</h2>
+
+            <p>
+                ReelCraft AI is an AI-powered reel generation
+                application designed to simplify the process of
+                creating slideshow videos with voice narration.
+            </p>
+
+            <p>
+                Users can upload multiple images, provide their
+                own narration text, and generate a vertical video
+                with AI-generated speech.
+            </p>
+        </div>
+
+        <div class="info-card">
+            <h2>How It Works</h2>
+
+            <div class="info-steps">
+                <div>
+                    <span>01</span>
+                    <h3>Upload Images</h3>
+                    <p>Select multiple images for your slideshow.</p>
+                </div>
+
+                <div>
+                    <span>02</span>
+                    <h3>Add Your Story</h3>
+                    <p>Enter the narration you want your reel to communicate.</p>
+                </div>
+
+                <div>
+                    <span>03</span>
+                    <h3>Generate Your Reel</h3>
+                    <p>AI narration and FFmpeg bring your images and story together.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="info-card">
+            <h2>Technology Behind the Project</h2>
+
+            <div class="tech-list">
+                <span>Python</span>
+                <span>Flask</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>ElevenLabs</span>
+                <span>FFmpeg</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}

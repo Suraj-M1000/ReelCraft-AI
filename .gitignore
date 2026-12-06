@@ -1,0 +1,49 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Generated user uploads
+/user_uploads/*
+!/user_uploads/.gitkeep
+
+# Generated reels
+/static/reels/*
+!/static/reels/.gitkeep
+
+# Keep only selected demo reels
+!/static/reels/1.mp4
+!/static/reels/2.mp4
+!/static/reels/3.mp4
+!/static/reels/4.mp4
+!/static/reels/5.mp4
+!/static/reels/6.mp4
+!/static/reels/7.mp4
+
+# Unused music directory
+/static/songs/
+
+# Runtime tracking files
+/done.txt
+/failed.txt
+
+# Temporary and system files
+*.log
+.DS_Store
+Thumbs.db

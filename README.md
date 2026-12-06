@@ -98,7 +98,7 @@ Reelcraft_AI/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Suraj-M1000/ReelCraft-AI.git
 cd Reelcraft_AI
 ```
 
